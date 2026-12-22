@@ -29,6 +29,8 @@ test('page has no horizontal overflow at the current viewport', async ({ page })
 
 test('skip link is available to keyboard users', async ({ page }) => {
   await page.goto('/');
+  const skipLink = page.locator('.skip-link');
+  await expect(skipLink).toHaveCount(1);
   await page.keyboard.press('Tab');
-  await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused();
+  await expect(skipLink).toBeFocused();
 });
