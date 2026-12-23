@@ -4,15 +4,16 @@ test('homepage renders its portfolio sections and metadata', async ({ page }) =>
   await page.goto('/', { waitUntil: 'domcontentloaded' });
   await expect(page.locator('head title')).toHaveCount(1);
   await expect(page.getByRole('heading', { level: 1, name: /Sheng-Hao/ })).toBeVisible();
-  for (const label of ['About', 'Projects', 'Areas of practice', 'Get in touch']) {
+  for (const label of ['About', 'What I work across', 'Experience areas', 'Areas of practice', 'Get in touch']) {
     await expect(page.getByRole('heading', { name: label })).toBeVisible();
   }
+  await expect(page.getByText('Training Specialist at TSMC')).toBeVisible();
   await expect(page.getByRole('navigation', { name: 'Main navigation' })).toBeVisible();
 });
 
 test('navigation links target existing sections', async ({ page }) => {
   await page.goto('/', { waitUntil: 'domcontentloaded' });
-  for (const id of ['about', 'projects', 'capabilities', 'contact']) {
+  for (const id of ['about', 'experience', 'projects', 'capabilities', 'contact']) {
     const hasLink = await page.locator('a').evaluateAll((links, sectionId) =>
       links.some(link => new URL(link.href).hash === `#${sectionId}`), id
     );
