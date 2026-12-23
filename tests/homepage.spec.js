@@ -13,7 +13,10 @@ test('homepage renders its portfolio sections and metadata', async ({ page }) =>
 test('navigation links target existing sections', async ({ page }) => {
   await page.goto('/', { waitUntil: 'domcontentloaded' });
   for (const id of ['about', 'projects', 'capabilities', 'contact']) {
-    await expect(page.locator(`a[href$="#${id}"]`).first()).toHaveAttribute('href', new RegExp(`#${id}$`));
+    const hasLink = await page.locator('a').evaluateAll((links, sectionId) =>
+      links.some(link => new URL(link.href).hash === `#${sectionId}`), id
+    );
+    expect(hasLink, `expected a navigation link to #${id}`).toBe(true);
     await expect(page.locator(`#${id}`)).toHaveCount(1);
   }
 });
