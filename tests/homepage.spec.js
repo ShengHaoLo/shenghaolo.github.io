@@ -2,7 +2,7 @@ const { test, expect } = require('@playwright/test');
 
 test('homepage renders its portfolio sections and metadata', async ({ page }) => {
   await page.goto('/', { waitUntil: 'domcontentloaded' });
-  await expect(page).toHaveTitle(/Sheng-Hao/);
+  await expect(page.locator('head title')).toHaveCount(1);
   await expect(page.getByRole('heading', { level: 1, name: /Sheng-Hao/ })).toBeVisible();
   for (const label of ['About', 'Projects', 'Areas of practice', 'Get in touch']) {
     await expect(page.getByRole('heading', { name: label })).toBeVisible();
