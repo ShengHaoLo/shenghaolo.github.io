@@ -33,10 +33,10 @@ test('selected work page includes verified project, research and exhibition sect
     await expect(page.getByRole('heading', { name: label })).toBeVisible();
   }
   for (const item of ['IME-TW', 'GisneyLand', 'bPM', 'J-TOUR', '摸無路工作室', '還我安全聯大路', '版本不相容', '[DEMO] 說話']) {
-    await expect(page.getByText(new RegExp(item.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&'))).first()).toBeVisible();
+    await expect(page.getByText(item, { exact: false }).first()).toBeVisible();
   }
   await expect(page.getByRole('link', { name: /Read the journal article/ })).toHaveAttribute('href', 'https://doi.org/10.1155/jfq/8812946');
-  await expect(page.getByRole('link', { name: /Facebook exhibition record/ })).toHaveAttribute('href', /facebook\\.com/);
+  await expect(page.getByRole('link', { name: /Facebook exhibition record/ })).toHaveAttribute('href', /facebook\.com/);
 });
 
 test('page has no horizontal overflow at the current viewport', async ({ page }) => {
