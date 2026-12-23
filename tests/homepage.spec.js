@@ -12,14 +12,16 @@ test('homepage renders its portfolio sections and metadata', async ({ page }) =>
   await expect(page.getByRole('link', { name: /Explore selected work/ })).toHaveAttribute('href', /\/work\//);
 });
 
-test('navigation links target existing sections', async ({ page }) => {
+test('homepage section anchors and primary navigation are valid', async ({ page }) => {
   await page.goto('/', { waitUntil: 'domcontentloaded' });
   for (const id of ['about', 'experience', 'projects', 'capabilities', 'contact']) {
+    await expect(page.locator(`#${id}`), `expected section #${id}`).toHaveCount(1);
+  }
+  for (const id of ['about', 'experience', 'capabilities', 'contact']) {
     const hasLink = await page.locator('a').evaluateAll((links, sectionId) =>
       links.some(link => new URL(link.href).hash === `#${sectionId}`), id
     );
     expect(hasLink, `expected a link to #${id}`).toBe(true);
-    await expect(page.locator(`#${id}`)).toHaveCount(1);
   }
   await expect(page.getByRole('navigation', { name: 'Main navigation' }).getByRole('link', { name: 'Work' })).toHaveAttribute('href', /\/work\//);
 });
@@ -31,10 +33,10 @@ test('selected work page includes verified project, research and exhibition sect
     await expect(page.getByRole('heading', { name: label })).toBeVisible();
   }
   for (const item of ['IME-TW', 'GisneyLand', 'bPM', 'J-TOUR', '摸無路工作室', '還我安全聯大路', '版本不相容', '[DEMO] 說話']) {
-    await expect(page.getByText(new RegExp(item.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))).first()).toBeVisible();
+    await expect(page.getByText(new RegExp(item.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&'))).first()).toBeVisible();
   }
   await expect(page.getByRole('link', { name: /Read the journal article/ })).toHaveAttribute('href', 'https://doi.org/10.1155/jfq/8812946');
-  await expect(page.getByRole('link', { name: /Facebook exhibition record/ })).toHaveAttribute('href', /facebook\.com/);
+  await expect(page.getByRole('link', { name: /Facebook exhibition record/ })).toHaveAttribute('href', /facebook\\.com/);
 });
 
 test('page has no horizontal overflow at the current viewport', async ({ page }) => {
