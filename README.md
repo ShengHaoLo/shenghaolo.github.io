@@ -1,18 +1,37 @@
-# Sheng-Hao
-Hi there, I'm Sheng-Hao from Taiwan. Here's a website that shows my profile and works. Please enjoy!
+# Sheng-Hao — Portfolio
 
-# Profile
+A personal portfolio built with Jekyll and a responsive technical visual system.
 
-## Bio
+## Local development
 
-## Certificate
+Requirements: Ruby, Bundler, and Node.js.
 
-# Works
+```sh
+bundle install
+npm install
+bundle exec jekyll serve
+```
 
-## Gallery
+Open http://127.0.0.1:4000.
 
-## Media
+## Validation
 
-## Project
+```sh
+bundle exec jekyll build
+npx playwright install chromium
+npm test
+```
 
-##### shenghaolo.github.io © 2024
+Playwright checks homepage content, section navigation, keyboard skip-link access, and horizontal overflow on desktop and mobile Chromium viewports.
+
+## Content policy
+
+Project cards currently describe portfolio categories, not verified case studies. Replace them with reviewed project details, links, images, and outcomes before presenting them as completed work. Add biography, certificates, and contact details only after confirming the exact public information.
+
+## Structure
+
+- `index.html` — homepage
+- `_layouts/default.html` — accessible page shell and navigation
+- `assets/css/style.css` — responsive technical theme
+- `tests/` — Playwright browser smoke tests
+- `.github/workflows/ci.yml` — build and test pipeline

@@ -1,3 +1,18 @@
-theme: jekyll-theme-minimal
-title: Sheng-Hao's homepage
-description: Bookmark this to keep an eye on my project updates!
+title: "Sheng-Hao | Portfolio"
+description: "Professional portfolio, selected projects, and technical work by Sheng-Hao."
+url: "https://shenghaolo.github.io"
+baseurl: ""
+markdown: kramdown
+permalink: pretty
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - node_modules
+  - vendor
+  - tests
+  - package.json
+  - package-lock.json
+  - playwright.config.js
+  - Gemfile
+  - Gemfile.lock
