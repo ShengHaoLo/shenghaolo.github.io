@@ -75,3 +75,32 @@ test('page has no horizontal overflow on a narrow 320px viewport', async ({ page
   }));
   expect(dimensions.document).toBeLessThanOrEqual(dimensions.viewport);
 });
+
+
+test('homepage loads and applies the portfolio stylesheet', async ({ page }) => {
+  await page.goto('/', { waitUntil: 'networkidle' });
+
+  const stylesheet = page.locator('link[rel="stylesheet"][href*="/assets/css/style.css"]');
+  await expect(stylesheet).toHaveCount(1);
+  const href = await stylesheet.getAttribute('href');
+  const response = await page.request.get(new URL(href, page.url()).toString());
+
+  expect(response.status(), 'stylesheet request should succeed').toBe(200);
+  expect(response.headers()['content-type'] || '').toContain('text/css');
+  await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(11, 18, 32)');
+  await expect(page.locator('.site-header')).toHaveCSS('display', 'flex');
+});
+
+test('selected work page loads and applies the portfolio stylesheet', async ({ page }) => {
+  await page.goto('/work/', { waitUntil: 'networkidle' });
+
+  const stylesheet = page.locator('link[rel="stylesheet"][href*="/assets/css/style.css"]');
+  await expect(stylesheet).toHaveCount(1);
+  const href = await stylesheet.getAttribute('href');
+  const response = await page.request.get(new URL(href, page.url()).toString());
+
+  expect(response.status(), 'stylesheet request should succeed on /work/').toBe(200);
+  expect(response.headers()['content-type'] || '').toContain('text/css');
+  await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(11, 18, 32)');
+  await expect(page.locator('.work-entry').first()).toHaveCSS('background-color', 'rgb(17, 28, 46)');
+});
