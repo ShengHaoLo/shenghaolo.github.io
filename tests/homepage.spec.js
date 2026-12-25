@@ -47,6 +47,15 @@ test('selected work page includes verified project, research and exhibition sect
   for (const item of ['IME-TW', 'GisneyLand', 'bPM', 'J-TOUR', '摸無路工作室', '還我安全聯大路', '版本不相容', '[DEMO] 說話']) {
     await expect(page.getByText(item, { exact: false }).first()).toBeVisible();
   }
+  const studio = page.locator('#bongboloo');
+  await expect(studio).toBeVisible();
+  await expect(studio).toContainText('FOUNDER & STUDIO LEAD');
+  for (const service of ['brand design', 'graphic design', 'web design', 'digital marketing', 'arts and cultural events']) {
+    await expect(studio).toContainText(service);
+  }
+  await expect(studio.getByRole('link', { name: 'Visit the studio website' })).toHaveAttribute('href', 'https://bongboloo.com/');
+  await expect(studio).not.toContainText('恭敬路');
+  await expect(studio).not.toContainText('0984-256-825');
   await expect(page.getByRole('link', { name: /Read the journal article/ })).toHaveAttribute('href', 'https://doi.org/10.1155/jfq/8812946');
   await expect(page.getByRole('link', { name: /Facebook exhibition record/ })).toHaveAttribute('href', /facebook\.com/);
 });
