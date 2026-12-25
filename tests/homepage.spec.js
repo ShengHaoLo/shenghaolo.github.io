@@ -1,7 +1,9 @@
 const { test, expect } = require('@playwright/test');
 
 test('homepage renders its portfolio sections and metadata', async ({ page }) => {
-  await page.goto('/', { waitUntil: 'domcontentloaded' });
+  const response = await page.goto('/', { waitUntil: 'load' });
+  expect(response, 'homepage navigation should return a document response').not.toBeNull();
+  expect(response.status(), 'homepage should return HTTP 200').toBe(200);
   await expect(page.locator('head title')).toHaveCount(1);
   await expect(page.getByRole('heading', { level: 1, name: /Sheng-Hao/ })).toBeVisible();
   for (const label of ['About', 'What I work across', 'Experience areas', 'Areas of practice', 'Get in touch']) {
