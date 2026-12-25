@@ -79,49 +79,57 @@ test('page has no horizontal overflow on a narrow 320px viewport', async ({ page
 
 
 async function expectPortfolioStylesheet(page, path) {
-  const stylesheetResponse = page.waitForResponse(response =>
-    response.url().includes('/assets/css/style.css')
-  );
+  await page.goto(path, { waitUntil: 'domcontentloaded' });
 
-  await page.goto(path, { waitUntil: 'load' });
+  // Select this portfolio's stylesheet explicitly. A page can contain other
+  // stylesheets (for example, reset/theme CSS); reading the first stylesheet
+  // would produce false diagnostics.
+  const stylesheet = page.locator('link[rel="stylesheet"][href$="/assets/css/style.css"]');
+  await expect(stylesheet, 'the portfolio stylesheet link should exist exactly once').toHaveCount(1);
 
-  const response = await stylesheetResponse;
-  expect(response.status(), 'the browser stylesheet request should succeed').toBe(200);
-  expect(response.headers()['content-type'] || '').toContain('text/css');
-  const responseCss = await response.text();
-
-  const stylesheetState = await page.locator('link[rel="stylesheet"]').evaluate(link => ({
-    href: link.href,
-    loaded: Boolean(link.sheet),
-    ruleCount: link.sheet ? link.sheet.cssRules.length : 0
-  }));
-
-  expect(stylesheetState.loaded, `stylesheet should be attached: ${stylesheetState.href}`).toBe(true);
-  expect(stylesheetState.ruleCount, `stylesheet should contain parsed rules: ${stylesheetState.href}`).toBeGreaterThan(0);
-  const appliedStyles = await page.evaluate(() => {
-    const link = document.querySelector('link[rel="stylesheet"]');
-    const rules = link?.sheet ? Array.from(link.sheet.cssRules).map(rule => rule.cssText) : [];
-    const allSheets = Array.from(document.styleSheets).map(sheet => ({ href: sheet.href, disabled: sheet.disabled, rules: sheet.cssRules.length }));
+  const stylesheetState = await stylesheet.evaluate(link => {
+    const rules = link.sheet ? Array.from(link.sheet.cssRules) : [];
     return {
-      href: link?.href,
-      media: link?.media,
-      disabled: link?.disabled,
-      sheetHref: link?.sheet?.href,
+      href: link.href,
+      media: link.media,
+      disabled: link.disabled,
+      loaded: Boolean(link.sheet),
       ruleCount: rules.length,
-      firstRules: rules.slice(0, 12),
-      bodyRules: rules.filter(rule => /body\\s*\\{/.test(rule)),
-      allSheets,
+      bodyRules: rules.filter(rule => /^body\\s*\\{/.test(rule.cssText)),
       rootBackgroundVariable: getComputedStyle(document.documentElement).getPropertyValue('--bg').trim(),
       bodyBackground: getComputedStyle(document.body).backgroundColor,
       headerDisplay: getComputedStyle(document.querySelector('.site-header')).display
     };
   });
-  expect(responseCss, `stylesheet response prefix: ${responseCss.slice(0, 500)}`).toContain(':root');
-  expect(responseCss, `stylesheet response size: ${responseCss.length}`).toContain('--bg');
-  expect(appliedStyles.rootBackgroundVariable, `stylesheet diagnostics: ${JSON.stringify(appliedStyles)}`).toBe('#0b1220');
-  expect(appliedStyles.bodyBackground, `stylesheet diagnostics: ${JSON.stringify(appliedStyles)}`).toBe('rgb(11, 18, 32)');
-  expect(appliedStyles.headerDisplay, `stylesheet diagnostics: ${JSON.stringify(appliedStyles)}`).toBe('flex');
+
+  expect(stylesheetState.loaded, `stylesheet should be attached: ${stylesheetState.href}`).toBe(true);
+  expect(stylesheetState.ruleCount, `stylesheet should contain parsed rules: ${stylesheetState.href}`).toBeGreaterThan(0);
+  expect(stylesheetState.bodyRules, 'the portfolio stylesheet should define a body rule').not.toHaveLength(0);
+  expect(stylesheetState.rootBackgroundVariable).toBe('#0b1220');
+  expect(stylesheetState.bodyBackground).toBe('rgb(11, 18, 32)');
+  expect(stylesheetState.headerDisplay).toBe('flex');
+
+  // Verify the CSS asset itself, not an unrelated stylesheet response.
+  const assetResponse = await page.request.get(stylesheetState.href);
+  expect(assetResponse.status()).toBe(200);
+  expect(assetResponse.headers()['content-type'] || '').toContain('text/css');
+  const cssText = await assetResponse.text();
+  expect(cssText).toContain(':root');
+  expect(cssText).toContain('--bg');
 }
+
+test('mobile navigation and work sections use the responsive layout', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.goto('/work/', { waitUntil: 'domcontentloaded' });
+  const nav = page.locator('.site-nav');
+  await expect(nav).toBeVisible();
+  await expect(nav.getByRole('link', { name: 'Work' })).toBeVisible();
+  await expect(page.locator('.work-section').first()).toHaveCSS('grid-template-columns', /\\d+px/);
+  const columns = await page.locator('.work-section').first().evaluate(element =>
+    getComputedStyle(element).gridTemplateColumns.split(' ').length
+  );
+  expect(columns, 'mobile work sections should collapse to a single column').toBe(1);
+});
 
 test('homepage loads and applies the portfolio stylesheet', async ({ page }) => {
   await expectPortfolioStylesheet(page, '/');
