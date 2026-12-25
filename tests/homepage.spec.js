@@ -107,7 +107,9 @@ async function expectPortfolioStylesheet(page, path) {
       disabled: link?.disabled,
       sheetHref: link?.sheet?.href,
       ruleCount: rules.length,
-      bodyRules: rules.filter(rule => /(^|\\})\\s*body\\s*\\{/.test(rule) || rule.includes('body{')),
+      firstRules: rules.slice(0, 12),
+      bodyRules: rules.filter(rule => /body\\s*\\{/.test(rule)),
+      allSheets
       bodyBackground: getComputedStyle(document.body).backgroundColor,
       headerDisplay: getComputedStyle(document.querySelector('.site-header')).display
     };
