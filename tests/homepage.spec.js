@@ -100,6 +100,7 @@ async function expectPortfolioStylesheet(page, path) {
   const appliedStyles = await page.evaluate(() => {
     const link = document.querySelector('link[rel="stylesheet"]');
     const rules = link?.sheet ? Array.from(link.sheet.cssRules).map(rule => rule.cssText) : [];
+    const allSheets = Array.from(document.styleSheets).map(sheet => ({ href: sheet.href, disabled: sheet.disabled, rules: sheet.cssRules.length }));
     return {
       href: link?.href,
       media: link?.media,
