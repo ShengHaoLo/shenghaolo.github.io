@@ -73,14 +73,15 @@ permalink: /work/
 
 <section class="work-section" id="entrepreneurship" aria-labelledby="entrepreneurship-title">
   <div class="section-heading"><p class="eyebrow">03 / ENTREPRENEURSHIP</p><h2 id="entrepreneurship-title">Independent practice</h2></div>
-  <article class="work-entry">
-    <div class="work-entry-top"><p class="card-index">FOUNDED / AUGUST 2020</p><span class="work-status">HISTORICAL BUSINESS</span></div>
+  <article class="work-entry" id="bongboloo">
+    <div class="work-entry-top"><p class="card-index">FOUNDED / AUGUST 2020</p><span class="work-status">FOUNDER &amp; STUDIO LEAD</span></div>
     <h3>摸無路工作室 — Bong Bô Lô</h3>
-    <p>Founded an independent creative studio in 2020, bringing together digital creative work and services spanning design, advertising, data processing, and arts-related activity. The description reflects the studio's historical scope and does not imply that it is currently operating.</p>
-    <p class="work-meta">Focus: entrepreneurship · creative services · digital communication · design</p>
+    <p>Founded and led an independent creative studio, taking responsibility for its overall operation and bringing together brand identity, graphic design, website planning and design, digital marketing, and arts and cultural event projects. The studio's work connected creative direction with practical digital services and cultural programming.</p>
+    <p class="work-meta">Role: founder · owner · overall studio management</p>
+    <p class="work-meta">Services: brand design · graphic design · web design · digital marketing · arts and cultural events</p>
+    <p class="muted work-note">This is a historical account of the studio and its services; it is not presented as a currently operating physical business. No former studio address or outdated contact details are published.</p>
     <ul class="link-list">
-      <li><a href="https://bongboloo.com/index.html">Archived studio website</a></li>
-      <li><a href="https://findbiz.nat.gov.tw/">Taiwan business registration search</a></li>
+      <li><a href="https://bongboloo.com/">Visit the studio website</a></li>
     </ul>
   </article>
 </section>
