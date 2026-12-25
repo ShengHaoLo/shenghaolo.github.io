@@ -38,7 +38,7 @@ test('homepage section anchors and primary navigation are valid', async ({ page 
 test('selected work page includes verified project, research and exhibition sections', async ({ page }) => {
   await page.goto('/work/', { waitUntil: 'domcontentloaded' });
   await expect(page.getByRole('heading', { level: 1, name: /Selected Work/ })).toBeVisible();
-  for (const label of ['Products & engineering', 'Publication', 'Independent practice', 'Civic & community work', 'Exhibitions & creative work', 'Education']) {
+  for (const label of ['Research & publication', 'Entrepreneurship & creative work', 'Civic & community initiative', 'Technology & creative projects', 'Education']) {
     await expect(page.getByRole('heading', { name: label })).toBeVisible();
   }
   for (const id of ['ime-tw', 'gisneyland', 'bpm', 'j-tour']) {
@@ -47,7 +47,7 @@ test('selected work page includes verified project, research and exhibition sect
   for (const item of ['IME-TW', 'GisneyLand', 'bPM', 'J-TOUR', '摸無路工作室', '還我安全聯大路', '版本不相容', '[DEMO] 說話']) {
     await expect(page.getByText(item, { exact: false }).first()).toBeVisible();
   }
-  const civic = page.getByRole('heading', { name: '還我安全聯大路' }).locator('..');
+  const civic = page.locator('#safe-nuu-road');
   await expect(civic).toContainText('more than 1,000');
   await expect(civic.getByRole('link', { name: /contemporary report with details/ })).toHaveAttribute('href', /will-news\.info/);
   const studio = page.locator('#bongboloo');
