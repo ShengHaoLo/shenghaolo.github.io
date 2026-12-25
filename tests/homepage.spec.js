@@ -97,8 +97,22 @@ async function expectPortfolioStylesheet(page, path) {
 
   expect(stylesheetState.loaded, `stylesheet should be attached: ${stylesheetState.href}`).toBe(true);
   expect(stylesheetState.ruleCount, `stylesheet should contain parsed rules: ${stylesheetState.href}`).toBeGreaterThan(0);
-  await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(11, 18, 32)');
-  await expect(page.locator('.site-header')).toHaveCSS('display', 'flex');
+  const appliedStyles = await page.evaluate(() => {
+    const link = document.querySelector('link[rel="stylesheet"]');
+    const rules = link?.sheet ? Array.from(link.sheet.cssRules).map(rule => rule.cssText) : [];
+    return {
+      href: link?.href,
+      media: link?.media,
+      disabled: link?.disabled,
+      sheetHref: link?.sheet?.href,
+      ruleCount: rules.length,
+      bodyRules: rules.filter(rule => /(^|\\})\\s*body\\s*\\{/.test(rule) || rule.includes('body{')),
+      bodyBackground: getComputedStyle(document.body).backgroundColor,
+      headerDisplay: getComputedStyle(document.querySelector('.site-header')).display
+    };
+  });
+  expect(appliedStyles.bodyBackground, `stylesheet diagnostics: ${JSON.stringify(appliedStyles)}`).toBe('rgb(11, 18, 32)');
+  expect(appliedStyles.headerDisplay, `stylesheet diagnostics: ${JSON.stringify(appliedStyles)}`).toBe('flex');
 }
 
 test('homepage loads and applies the portfolio stylesheet', async ({ page }) => {
