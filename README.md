@@ -26,12 +26,12 @@ Playwright checks homepage content, section navigation, keyboard skip-link acces
 
 ## Content policy
 
-Project cards currently describe portfolio categories, not verified case studies. Replace them with reviewed project details, links, images, and outcomes before presenting them as completed work. Add biography, certificates, and contact details only after confirming the exact public information.
+Homepage cards link to selected project entries on the work page. Content distinguishes ongoing development, merged team contributions, private work, and completed public work. Descriptions should remain evidence-based: do not invent dates, metrics, credentials, outcomes, or confidential implementation details.
 
 ## Structure
 
 - `index.html` — homepage
 - `_layouts/default.html` — accessible page shell and navigation
-- `assets/css/style.css` — responsive technical theme
+- `assets/css/portfolio.css` — responsive technical theme
 - `tests/` — Playwright browser smoke tests
 - `.github/workflows/ci.yml` — build and test pipeline
