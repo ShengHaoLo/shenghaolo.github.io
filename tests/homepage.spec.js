@@ -88,6 +88,7 @@ async function expectPortfolioStylesheet(page, path) {
   const response = await stylesheetResponse;
   expect(response.status(), 'the browser stylesheet request should succeed').toBe(200);
   expect(response.headers()['content-type'] || '').toContain('text/css');
+  const responseCss = await response.text();
 
   const stylesheetState = await page.locator('link[rel="stylesheet"]').evaluate(link => ({
     href: link.href,
@@ -110,10 +111,14 @@ async function expectPortfolioStylesheet(page, path) {
       firstRules: rules.slice(0, 12),
       bodyRules: rules.filter(rule => /body\\s*\\{/.test(rule)),
       allSheets,
+      rootBackgroundVariable: getComputedStyle(document.documentElement).getPropertyValue('--bg').trim(),
       bodyBackground: getComputedStyle(document.body).backgroundColor,
       headerDisplay: getComputedStyle(document.querySelector('.site-header')).display
     };
   });
+  expect(responseCss, `stylesheet response prefix: ${responseCss.slice(0, 500)}`).toContain(':root');
+  expect(responseCss, `stylesheet response size: ${responseCss.length}`).toContain('--bg');
+  expect(appliedStyles.rootBackgroundVariable, `stylesheet diagnostics: ${JSON.stringify(appliedStyles)}`).toBe('#0b1220');
   expect(appliedStyles.bodyBackground, `stylesheet diagnostics: ${JSON.stringify(appliedStyles)}`).toBe('rgb(11, 18, 32)');
   expect(appliedStyles.headerDisplay, `stylesheet diagnostics: ${JSON.stringify(appliedStyles)}`).toBe('flex');
 }
