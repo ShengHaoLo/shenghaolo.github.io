@@ -103,7 +103,7 @@ async function expectPortfolioStylesheet(page, path) {
       disabled: link.disabled,
       loaded: Boolean(link.sheet),
       ruleCount: rules.length,
-      bodyRules: rules.filter(rule => /^body\\s*\\{/.test(rule.cssText)),
+      bodyRules: rules.filter(rule => /^body\s*\{/.test(rule.cssText)),
       rootRule: rules.find(rule => rule.selectorText === ':root')?.cssText || null,
       rootRuleBackgroundVariable: rules.find(rule => rule.selectorText === ':root')?.style?.getPropertyValue('--bg').trim() || '',
       rootBackgroundVariable: getComputedStyle(document.documentElement).getPropertyValue('--bg').trim(),
