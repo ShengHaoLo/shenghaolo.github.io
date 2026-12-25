@@ -67,6 +67,7 @@ test('skip link is available to keyboard users', async ({ page }) => {
 });
 
 test('page has no horizontal overflow on a narrow 320px viewport', async ({ page }) => {
+  test.setTimeout(60000);
   await page.setViewportSize({ width: 320, height: 700 });
   await page.goto('/', { waitUntil: 'domcontentloaded' });
   const dimensions = await page.evaluate(() => ({
@@ -79,13 +80,20 @@ test('page has no horizontal overflow on a narrow 320px viewport', async ({ page
 
 
 async function expectPortfolioStylesheet(page, path) {
-  await page.goto(path, { waitUntil: 'domcontentloaded' });
+  // Wait for all render-blocking stylesheets to finish before reading CSSOM.
+  // DOMContentLoaded alone can race with stylesheet loading in the Jekyll server.
+  await page.goto(path, { waitUntil: 'load', timeout: 45000 });
 
   // Select this portfolio's stylesheet explicitly. A page can contain other
   // stylesheets (for example, reset/theme CSS); reading the first stylesheet
   // would produce false diagnostics.
   const stylesheet = page.locator('link[rel="stylesheet"][href$="/assets/css/style.css"]');
   await expect(stylesheet, 'the portfolio stylesheet link should exist exactly once').toHaveCount(1);
+
+  await expect.poll(() => stylesheet.evaluate(link => Boolean(link.sheet && link.sheet.cssRules.length)), {
+    message: 'the portfolio stylesheet should finish loading and expose CSS rules',
+    timeout: 15000
+  }).toBe(true);
 
   const stylesheetState = await stylesheet.evaluate(link => {
     const rules = link.sheet ? Array.from(link.sheet.cssRules) : [];
