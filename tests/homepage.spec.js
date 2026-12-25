@@ -87,7 +87,7 @@ async function expectPortfolioStylesheet(page, path) {
   // Select this portfolio's stylesheet explicitly. A page can contain other
   // stylesheets (for example, reset/theme CSS); reading the first stylesheet
   // would produce false diagnostics.
-  const stylesheet = page.locator('link[rel="stylesheet"][href$="/assets/css/style.css"]');
+  const stylesheet = page.locator('link[rel="stylesheet"][href$="/assets/css/portfolio.css"]');
   await expect(stylesheet, 'the portfolio stylesheet link should exist exactly once').toHaveCount(1);
 
   await expect.poll(() => stylesheet.evaluate(link => Boolean(link.sheet && link.sheet.cssRules.length)), {
