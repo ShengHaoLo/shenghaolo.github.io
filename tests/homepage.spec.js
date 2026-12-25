@@ -16,6 +16,9 @@ test('homepage renders its portfolio sections and metadata', async ({ page }) =>
     await expect(page.getByRole('heading', { name: project, exact: true })).toBeVisible();
   }
   await expect(page.getByText('PROJECT DETAILS TO BE ADDED')).toHaveCount(0);
+  for (const id of ['ime-tw', 'gisneyland', 'bpm', 'j-tour']) {
+    await expect(page.locator(`a[href$="#${id}"]`), `homepage should link to #${id}`).toHaveCount(1);
+  }
 });
 
 test('homepage section anchors and primary navigation are valid', async ({ page }) => {
@@ -37,6 +40,9 @@ test('selected work page includes verified project, research and exhibition sect
   await expect(page.getByRole('heading', { level: 1, name: /Selected Work/ })).toBeVisible();
   for (const label of ['Products & engineering', 'Publication', 'Independent practice', 'Civic & community work', 'Exhibitions & creative work', 'Education']) {
     await expect(page.getByRole('heading', { name: label })).toBeVisible();
+  }
+  for (const id of ['ime-tw', 'gisneyland', 'bpm', 'j-tour']) {
+    await expect(page.locator(`#${id}`), `expected project anchor #${id}`).toHaveCount(1);
   }
   for (const item of ['IME-TW', 'GisneyLand', 'bPM', 'J-TOUR', '摸無路工作室', '還我安全聯大路', '版本不相容', '[DEMO] 說話']) {
     await expect(page.getByText(item, { exact: false }).first()).toBeVisible();
