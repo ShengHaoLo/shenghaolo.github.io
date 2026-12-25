@@ -95,7 +95,7 @@ async function expectPortfolioStylesheet(page, path) {
       disabled: link.disabled,
       loaded: Boolean(link.sheet),
       ruleCount: rules.length,
-      bodyRules: rules.filter(rule => /^body\\s*\\{/.test(rule.cssText)),
+      bodyRules: rules.filter(rule => /^body\s*\{/.test(rule.cssText)),
       rootBackgroundVariable: getComputedStyle(document.documentElement).getPropertyValue('--bg').trim(),
       bodyBackground: getComputedStyle(document.body).backgroundColor,
       headerDisplay: getComputedStyle(document.querySelector('.site-header')).display
@@ -124,7 +124,7 @@ test('mobile navigation and work sections use the responsive layout', async ({ p
   const nav = page.locator('.site-nav');
   await expect(nav).toBeVisible();
   await expect(nav.getByRole('link', { name: 'Work' })).toBeVisible();
-  await expect(page.locator('.work-section').first()).toHaveCSS('grid-template-columns', /\\d+px/);
+  await expect(page.locator('.work-section').first()).toHaveCSS('grid-template-columns', );
   const columns = await page.locator('.work-section').first().evaluate(element =>
     getComputedStyle(element).gridTemplateColumns.split(' ').length
   );
