@@ -69,9 +69,16 @@ test('skip link is available to keyboard users', async ({ page }) => {
 });
 
 test('page has no horizontal overflow on a narrow 320px viewport', async ({ page }) => {
-  test.setTimeout(60000);
   await page.setViewportSize({ width: 320, height: 700 });
-  await page.goto('/', { waitUntil: 'domcontentloaded' });
+  // Commit navigation first so a delayed stylesheet cannot stall DOMContentLoaded.
+  await page.goto('/', { waitUntil: 'commit' });
+  await expect(page.locator('body')).toBeVisible();
+  const stylesheet = page.locator('link[rel="stylesheet"][href$="/assets/css/portfolio.css"]');
+  await expect(stylesheet).toHaveCount(1);
+  await expect.poll(() => stylesheet.evaluate(link => Boolean(link.sheet && link.sheet.cssRules.length)), {
+    message: 'responsive overflow check requires the portfolio stylesheet to be applied',
+    timeout: 15000
+  }).toBe(true);
   const dimensions = await page.evaluate(() => ({
     viewport: document.documentElement.clientWidth,
     document: document.documentElement.scrollWidth
