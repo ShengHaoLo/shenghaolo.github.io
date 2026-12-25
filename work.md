@@ -115,13 +115,14 @@ permalink: /work/
 <section class="work-section" id="exhibitions" aria-labelledby="exhibitions-title">
   <div class="section-heading"><p class="eyebrow">05 / ART &amp; CULTURE</p><h2 id="exhibitions-title">Exhibitions &amp; creative work</h2></div>
   <div class="work-list">
-    <article class="work-entry">
-      <div class="work-entry-top"><p class="card-index">GROUP EXHIBITION / 2020</p><span class="work-status">ARTIST: 昊昊</span></div>
+    <article class="work-entry" id="version-incompatible">
+      <div class="work-entry-top"><p class="card-index">GROUP PAINTING EXHIBITION / 2020</p><span class="work-status">ARTIST: 昊昊</span></div>
       <h3>版本不相容</h3>
-      <p>A three-artist group painting exhibition with 昊昊, 法西, and 薏仁 at Freedom Men Art Apartments in Taichung. The opening reception was held on 7 June 2020.</p>
-      <p class="work-meta">Venue: Freedom Men Art Apartments · Taichung, Taiwan</p>
-      <a class="text-link" href="https://www.facebook.com/100064377534604/posts/pfbid021pdik3Yk4xBPcBPQUrLYdjnBxqPYynfccqRyR3z7eFWbnQRWUrmNB71X8UFoA16hl/">View the Facebook exhibition record <span aria-hidden="true">↗</span></a>
-      <p class="muted work-note">Exhibition title, participating artist names, venue, and opening date are recorded from the original Facebook link and the artist's confirmation. The poster image can be added when the original image file is available.</p>
+      <p>A collaborative painting exhibition bringing together three artists — 昊昊, 法西, and 薏仁 — at Freedom Men Art Apartments in Taichung. The exhibition opened with a reception on 7 June 2020.</p>
+      <p class="work-meta">Role: participating artist · Artist name: 昊昊</p>
+      <p class="work-meta">Venue: Freedom Men Art Apartments · Taichung, Taiwan · Opening: 7 June 2020</p>
+      <a class="text-link" href="https://www.facebook.com/100064377534604/posts/pfbid021pdik3Yk4xBPcBPQUrLYdjnBxqPYynfccqRyR3z7eFWbnQRWUrmNB71X8UFoA16hl/">View the original Facebook exhibition record <span aria-hidden="true">↗</span></a>
+      <p class="muted work-note">The title, participating artists, venue, and opening date are based on the original event record and the artist's confirmation. The original poster or exhibition photographs have not yet been recovered, so no substitute imagery is used.</p>
     </article>
 
     <article class="work-entry">
