@@ -47,6 +47,9 @@ test('selected work page includes verified project, research and exhibition sect
   for (const item of ['IME-TW', 'GisneyLand', 'bPM', 'J-TOUR', '摸無路工作室', '還我安全聯大路', '版本不相容', '[DEMO] 說話']) {
     await expect(page.getByText(item, { exact: false }).first()).toBeVisible();
   }
+  const civic = page.getByRole('heading', { name: '還我安全聯大路' }).locator('..');
+  await expect(civic).toContainText('more than 1,000');
+  await expect(civic.getByRole('link', { name: /contemporary report with details/ })).toHaveAttribute('href', /will-news\.info/);
   const studio = page.locator('#bongboloo');
   await expect(studio).toBeVisible();
   await expect(studio).toContainText('FOUNDER & STUDIO LEAD');
