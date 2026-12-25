@@ -6,12 +6,16 @@ test('homepage renders its portfolio sections and metadata', async ({ page }) =>
   expect(response.status(), 'homepage should return HTTP 200').toBe(200);
   await expect(page.locator('head title')).toHaveCount(1);
   await expect(page.getByRole('heading', { level: 1, name: /Sheng-Hao/ })).toBeVisible();
-  for (const label of ['About', 'What I work across', 'Experience areas', 'Areas of practice', 'Get in touch']) {
+  for (const label of ['About', 'What I work across', 'Projects in practice', 'Areas of practice', 'Get in touch']) {
     await expect(page.getByRole('heading', { name: label })).toBeVisible();
   }
   await expect(page.getByText('Training Specialist at TSMC')).toBeVisible();
   await expect(page.getByRole('navigation', { name: 'Main navigation' })).toBeVisible();
   await expect(page.getByRole('link', { name: /Explore selected work/ })).toHaveAttribute('href', /\/work\//);
+  for (const project of ['IME-TW', 'GisneyLand', 'bPM', 'J-TOUR']) {
+    await expect(page.getByRole('heading', { name: project, exact: true })).toBeVisible();
+  }
+  await expect(page.getByText('PROJECT DETAILS TO BE ADDED')).toHaveCount(0);
 });
 
 test('homepage section anchors and primary navigation are valid', async ({ page }) => {
