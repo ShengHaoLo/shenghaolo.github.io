@@ -92,8 +92,11 @@ permalink: /work/
     <article class="work-entry">
       <div class="work-entry-top"><p class="card-index">2019 / STUDENT-LED ADVOCACY</p><span class="work-status">MEDIA DOCUMENTED</span></div>
       <h3>還我安全聯大路</h3>
-      <p>Initiated the “還我安全聯大路” student self-organized group at National United University, drafted a petition, coordinated campus outreach, and advocated for road-safety improvements. The work focused on articulating student commuting needs and communicating proposals to public authorities; it does not claim responsibility for subsequent road construction.</p>
-      <a class="text-link" href="https://unews.nccu.edu.tw/unews/1708-1-2">Read the University News report <span aria-hidden="true">↗</span></a>
+      <p>Convened the “還我安全聯大路” student self-organized group at National United University, drafted a petition, coordinated campus outreach, and produced a 3D-illustrated explainer video about the road-safety issues. Contemporary reporting documented more than 1,000 student, faculty, and alumni signatures within four days. The work focused on articulating student commuting needs and communicating proposals to public authorities; it does not claim responsibility for subsequent road construction.</p>
+      <ul class="link-list">
+        <li><a href="https://unews.nccu.edu.tw/unews/1708-1-2">Read the University News report</a></li>
+        <li><a href="https://will-news.info/2019/10/06/%E9%82%84%E6%88%91%E5%AE%89%E5%85%A8%E8%81%AF%E5%A4%A7%E8%B7%AF%EF%BC%814%E5%A4%A9%E9%80%BE%E5%8D%83%E5%B8%AB%E7%94%9F%E9%80%A3%E7%BD%B2/">Read the contemporary report with details of the petition and explainer video</a></li>
+      </ul>
     </article>
 
     <article class="work-entry">
