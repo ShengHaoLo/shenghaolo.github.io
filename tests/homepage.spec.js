@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
 
 test('homepage renders its portfolio sections and metadata', async ({ page }) => {
-  const response = await page.goto('/', { waitUntil: 'load' });
+  const response = await page.goto('/', { waitUntil: 'domcontentloaded' });
   expect(response, 'homepage navigation should return a document response').not.toBeNull();
   expect(response.status(), 'homepage should return HTTP 200').toBe(200);
   await expect(page.locator('head title')).toHaveCount(1);
