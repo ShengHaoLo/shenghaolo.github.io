@@ -15,7 +15,7 @@ permalink: /work/
 <section class="work-section" id="technology" aria-labelledby="technology-title">
   <div class="section-heading"><p class="eyebrow">01 / TECHNOLOGY</p><h2 id="technology-title">Products &amp; engineering</h2></div>
   <div class="work-list">
-    <article class="work-entry">
+    <article class="work-entry" id="ime-tw">
       <div class="work-entry-top"><p class="card-index">PUBLIC / OPEN SOURCE</p><span class="work-status">ONGOING DEVELOPMENT</span></div>
       <h3>IME-TW — Taiwan Multilingual Input Method</h3>
       <p>A multilingual input-method project exploring input experiences for Taiwanese languages and scripts, including Mandarin, Taiwanese Hokkien, Hakka, Indigenous languages, phonetic systems, extended Latin characters, dictionaries, and mobile-friendly interaction.</p>
@@ -23,7 +23,7 @@ permalink: /work/
       <a class="text-link" href="https://github.com/ShengHaoLo/IME-TW">View public repository <span aria-hidden="true">↗</span></a>
     </article>
 
-    <article class="work-entry">
+    <article class="work-entry" id="gisneyland">
       <div class="work-entry-top"><p class="card-index">TEAM CONTRIBUTION</p><span class="work-status">MERGED CONTRIBUTIONS</span></div>
       <h3>GisneyLand</h3>
       <p>Contributed to an existing team product through focused pull requests covering release and recovery documentation, ticker lifecycle behavior, mobile volunteer-interface layout, commerce image stability, checkout time consistency, and map-coordinate validation with regression tests. This entry describes individual contributions, not ownership of the whole product.</p>
@@ -39,14 +39,14 @@ permalink: /work/
       </ul>
     </article>
 
-    <article class="work-entry">
+    <article class="work-entry" id="bpm">
       <div class="work-entry-top"><p class="card-index">PRIVATE PROJECT</p><span class="work-status">PRIVATE / DETAILS ABSTRACTED</span></div>
       <h3>bPM — Business Process Management</h3>
       <p>Contributed to a private workflow-management application involving structured approval processes, role-based access, auditability, and automated testing. The repository and implementation details are intentionally not exposed.</p>
       <p class="work-meta">Focus: workflow design · application engineering · access control · audit trail · CI / testing</p>
     </article>
 
-    <article class="work-entry">
+    <article class="work-entry" id="j-tour">
       <div class="work-entry-top"><p class="card-index">COLLABORATIVE PRODUCT</p><span class="work-status">IN PROGRESS</span></div>
       <h3>J-TOUR</h3>
       <p>Contributing to a digital platform and brand experience, including a multi-page website rebuild and a Support &amp; Rewards interaction prototype. The referenced pull requests remain in progress; they are not presented as released production features.</p>
