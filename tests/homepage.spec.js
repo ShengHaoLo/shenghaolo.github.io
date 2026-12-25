@@ -57,7 +57,17 @@ test('selected work page includes verified project, research and exhibition sect
   await expect(studio.locator('address')).toHaveCount(0);
   await expect(studio.locator('a[href^="tel:"], a[href^="mailto:"]')).toHaveCount(0);
   await expect(page.getByRole('link', { name: /Read the journal article/ })).toHaveAttribute('href', 'https://doi.org/10.1155/jfq/8812946');
-  await expect(page.getByRole('link', { name: /Facebook exhibition record/ })).toHaveAttribute('href', /facebook\.com/);
+  const exhibition = page.locator('#version-incompatible');
+  await expect(exhibition).toBeVisible();
+  await expect(exhibition).toContainText('昊昊');
+  await expect(exhibition).toContainText('法西');
+  await expect(exhibition).toContainText('薏仁');
+  await expect(exhibition).toContainText('Freedom Men Art Apartments');
+  await expect(exhibition).toContainText('7 June 2020');
+  await expect(exhibition.getByRole('link', { name: /original Facebook exhibition record/ })).toHaveAttribute(
+    'href',
+    'https://www.facebook.com/100064377534604/posts/pfbid021pdik3Yk4xBPcBPQUrLYdjnBxqPYynfccqRyR3z7eFWbnQRWUrmNB71X8UFoA16hl/'
+  );
 });
 
 test('page has no horizontal overflow at the current viewport', async ({ page }) => {
