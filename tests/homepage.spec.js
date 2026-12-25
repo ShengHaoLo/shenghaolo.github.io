@@ -124,7 +124,6 @@ test('mobile navigation and work sections use the responsive layout', async ({ p
   const nav = page.locator('.site-nav');
   await expect(nav).toBeVisible();
   await expect(nav.getByRole('link', { name: 'Work' })).toBeVisible();
-  await expect(page.locator('.work-section').first()).toHaveCSS('grid-template-columns', );
   const columns = await page.locator('.work-section').first().evaluate(element =>
     getComputedStyle(element).gridTemplateColumns.split(' ').length
   );
