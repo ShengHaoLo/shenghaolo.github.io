@@ -54,8 +54,8 @@ test('selected work page includes verified project, research and exhibition sect
     await expect(studio).toContainText(service);
   }
   await expect(studio.getByRole('link', { name: 'Visit the studio website' })).toHaveAttribute('href', 'https://bongboloo.com/');
-  await expect(studio).not.toContainText('恭敬路');
-  await expect(studio).not.toContainText('0984-256-825');
+  await expect(studio.locator('address')).toHaveCount(0);
+  await expect(studio.locator('a[href^="tel:"], a[href^="mailto:"]')).toHaveCount(0);
   await expect(page.getByRole('link', { name: /Read the journal article/ })).toHaveAttribute('href', 'https://doi.org/10.1155/jfq/8812946');
   await expect(page.getByRole('link', { name: /Facebook exhibition record/ })).toHaveAttribute('href', /facebook\.com/);
 });
