@@ -80,9 +80,9 @@ test('page has no horizontal overflow on a narrow 320px viewport', async ({ page
 
 
 async function expectPortfolioStylesheet(page, path) {
-  // Wait for all render-blocking stylesheets to finish before reading CSSOM.
-  // DOMContentLoaded alone can race with stylesheet loading in the Jekyll server.
-  await page.goto(path, { waitUntil: 'load', timeout: 45000 });
+  // Do not wait for the window load event: unrelated resources can delay it.
+  // Wait for the document, then explicitly poll this stylesheet's CSSOM below.
+  await page.goto(path, { waitUntil: 'domcontentloaded', timeout: 45000 });
 
   // Select this portfolio's stylesheet explicitly. A page can contain other
   // stylesheets (for example, reset/theme CSS); reading the first stylesheet
@@ -103,7 +103,9 @@ async function expectPortfolioStylesheet(page, path) {
       disabled: link.disabled,
       loaded: Boolean(link.sheet),
       ruleCount: rules.length,
-      bodyRules: rules.filter(rule => /^body\s*\{/.test(rule.cssText)),
+      bodyRules: rules.filter(rule => /^body\\s*\\{/.test(rule.cssText)),
+      rootRule: rules.find(rule => rule.selectorText === ':root')?.cssText || null,
+      rootRuleBackgroundVariable: rules.find(rule => rule.selectorText === ':root')?.style?.getPropertyValue('--bg').trim() || '',
       rootBackgroundVariable: getComputedStyle(document.documentElement).getPropertyValue('--bg').trim(),
       bodyBackground: getComputedStyle(document.body).backgroundColor,
       headerDisplay: getComputedStyle(document.querySelector('.site-header')).display
@@ -113,7 +115,10 @@ async function expectPortfolioStylesheet(page, path) {
   expect(stylesheetState.loaded, `stylesheet should be attached: ${stylesheetState.href}`).toBe(true);
   expect(stylesheetState.ruleCount, `stylesheet should contain parsed rules: ${stylesheetState.href}`).toBeGreaterThan(0);
   expect(stylesheetState.bodyRules, 'the portfolio stylesheet should define a body rule').not.toHaveLength(0);
-  expect(stylesheetState.rootBackgroundVariable).toBe('#0b1220');
+  expect(stylesheetState.disabled, `stylesheet must be enabled: ${JSON.stringify(stylesheetState)}`).toBe(false);
+  expect(stylesheetState.rootRule, `stylesheet should include a :root rule: ${JSON.stringify(stylesheetState)}`).not.toBeNull();
+  expect(stylesheetState.rootRuleBackgroundVariable).toBe('#0b1220');
+  expect(stylesheetState.rootBackgroundVariable, `:root custom property should be applied: ${JSON.stringify(stylesheetState)}`).toBe('#0b1220');
   expect(stylesheetState.bodyBackground).toBe('rgb(11, 18, 32)');
   expect(stylesheetState.headerDisplay).toBe('flex');
 
