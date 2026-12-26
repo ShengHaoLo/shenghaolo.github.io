@@ -25,7 +25,7 @@ h1{margin:1.2rem 0 .6rem;font-size:clamp(4rem,11vw,8.5rem);line-height:.98;lette
 .section{display:grid;grid-template-columns:minmax(190px,.7fr) 2fr;gap:3rem;padding:5.5rem 0;border-top:1px solid var(--line)}
 .section-heading h2{margin:.7rem 0;font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.06em}
 .section-intro{max-width:720px;margin:0 0 1.2rem;font-size:1.25rem;line-height:1.6}
-.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
 .project-card{min-height:250px;padding:1.5rem;background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start}
 .project-card h3{margin:1.6rem 0 .5rem;font-size:1.2rem;line-height:1.35}.project-card p:not(.card-index){color:var(--muted);font-size:.9rem}
 .card-status{margin-top:auto;padding-top:1.2rem;color:var(--accent);font: .62rem ui-monospace,monospace;letter-spacing:.08em}

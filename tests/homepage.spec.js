@@ -6,12 +6,19 @@ test('homepage renders its portfolio sections and metadata', async ({ page }) =>
   expect(response.status(), 'homepage should return HTTP 200').toBe(200);
   await expect(page.locator('head title')).toHaveCount(1);
   await expect(page.getByRole('heading', { level: 1, name: /Sheng-Hao/ })).toBeVisible();
-  for (const label of ['About', 'What I work across', 'Experience areas', 'Areas of practice', 'Get in touch']) {
+  for (const label of ['About', 'What I work across', 'Projects in practice', 'Areas of practice', 'Get in touch']) {
     await expect(page.getByRole('heading', { name: label })).toBeVisible();
   }
   await expect(page.getByText('Training Specialist at TSMC')).toBeVisible();
   await expect(page.getByRole('navigation', { name: 'Main navigation' })).toBeVisible();
   await expect(page.getByRole('link', { name: /Explore selected work/ })).toHaveAttribute('href', /\/work\//);
+  for (const project of ['IME-TW', 'GisneyLand', 'bPM', 'J-TOUR']) {
+    await expect(page.getByRole('heading', { name: project, exact: true })).toBeVisible();
+  }
+  await expect(page.getByText('PROJECT DETAILS TO BE ADDED')).toHaveCount(0);
+  for (const id of ['ime-tw', 'gisneyland', 'bpm', 'j-tour']) {
+    await expect(page.locator(`a[href$="#${id}"]`), `homepage should link to #${id}`).toHaveCount(1);
+  }
 });
 
 test('homepage section anchors and primary navigation are valid', async ({ page }) => {
@@ -31,14 +38,39 @@ test('homepage section anchors and primary navigation are valid', async ({ page 
 test('selected work page includes verified project, research and exhibition sections', async ({ page }) => {
   await page.goto('/work/', { waitUntil: 'domcontentloaded' });
   await expect(page.getByRole('heading', { level: 1, name: /Selected Work/ })).toBeVisible();
-  for (const label of ['Products & engineering', 'Publication', 'Independent practice', 'Civic & community work', 'Exhibitions & creative work', 'Education']) {
+  for (const label of ['Research & publication', 'Entrepreneurship & creative work', 'Civic & community initiative', 'Technology & creative projects', 'Education']) {
     await expect(page.getByRole('heading', { name: label })).toBeVisible();
+  }
+  for (const id of ['ime-tw', 'gisneyland', 'bpm', 'j-tour']) {
+    await expect(page.locator(`#${id}`), `expected project anchor #${id}`).toHaveCount(1);
   }
   for (const item of ['IME-TW', 'GisneyLand', 'bPM', 'J-TOUR', '摸無路工作室', '還我安全聯大路', '版本不相容', '[DEMO] 說話']) {
     await expect(page.getByText(item, { exact: false }).first()).toBeVisible();
   }
+  const civic = page.locator('#safe-nuu-road');
+  await expect(civic).toContainText('more than 1,000');
+  await expect(civic.getByRole('link', { name: /contemporary report with details/ })).toHaveAttribute('href', /will-news\.info/);
+  const studio = page.locator('#bongboloo');
+  await expect(studio).toBeVisible();
+  await expect(studio).toContainText('FOUNDER & STUDIO LEAD');
+  for (const service of ['brand design', 'graphic design', 'web design', 'digital marketing', 'arts and cultural events']) {
+    await expect(studio).toContainText(service);
+  }
+  await expect(studio.getByRole('link', { name: 'Visit the studio website' })).toHaveAttribute('href', 'https://bongboloo.com/');
+  await expect(studio.locator('address')).toHaveCount(0);
+  await expect(studio.locator('a[href^="tel:"], a[href^="mailto:"]')).toHaveCount(0);
   await expect(page.getByRole('link', { name: /Read the journal article/ })).toHaveAttribute('href', 'https://doi.org/10.1155/jfq/8812946');
-  await expect(page.getByRole('link', { name: /Facebook exhibition record/ })).toHaveAttribute('href', /facebook\.com/);
+  const exhibition = page.locator('#version-incompatible');
+  await expect(exhibition).toBeVisible();
+  await expect(exhibition).toContainText('昊昊');
+  await expect(exhibition).toContainText('法西');
+  await expect(exhibition).toContainText('薏仁');
+  await expect(exhibition).toContainText('Freedom Men Art Apartments');
+  await expect(exhibition).toContainText('7 June 2020');
+  await expect(exhibition.getByRole('link', { name: /original Facebook exhibition record/ })).toHaveAttribute(
+    'href',
+    'https://www.facebook.com/100064377534604/posts/pfbid021pdik3Yk4xBPcBPQUrLYdjnBxqPYynfccqRyR3z7eFWbnQRWUrmNB71X8UFoA16hl/'
+  );
 });
 
 test('page has no horizontal overflow at the current viewport', async ({ page }) => {
