@@ -54,7 +54,10 @@ test('selected work page includes verified project, research and exhibition sect
   await expect(studentAssociation).toContainText('15th-term');
   await expect(studentAssociation).toContainText('91 votes');
   await expect(studentAssociation.getByRole('link', { name: /Official election-results announcement/ })).toHaveAttribute('href', 'https://www.facebook.com/share/p/1Fds5SuCCh/');
+  await expect(studentAssociation.getByRole('link', { name: /Additional event organized/ })).toHaveAttribute('href', 'https://www.facebook.com/share/p/1KCFtzHSUo/');
   await expect(studentAssociation).not.toContainText('U0558030');
+  const community = page.locator('#community-programmes');
+  await expect(community).toContainText('DATE NOT ESTABLISHED');
   const cereals = page.locator('#chat-cereals');
   await expect(cereals).toContainText('五股雜量');
   await expect(cereals).toContainText('each edition');
