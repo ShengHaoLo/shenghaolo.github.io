@@ -55,29 +55,7 @@ permalink: /work/
   </div>
 </section>
 
-<section class="work-section" id="year-2018" aria-labelledby="year-2018-title">
-  <div class="section-heading"><p class="eyebrow">2018–2019</p><h2 id="year-2018-title">Student leadership &amp; community</h2></div>
-  <article class="work-entry" id="nuu-student-association">
-    <div class="work-entry-top"><p class="card-index">2018–2019 / STUDENT GOVERNANCE</p><span class="work-status">15TH-TERM PRESIDENT</span></div>
-    <h3>國立聯合大學學生會第十五屆會長</h3>
-    <p>Served as president of the 15th-term National United University Student Association from 2018 to 2019. The election-results announcement identified the ticket of 羅生昊 (president) and 金佩臻 (vice president) as elected. The published result recorded 91 votes for the ticket, 67 votes for “以上皆不贊成,” and 158 valid ballots.</p>
-    <p class="work-meta">Role: Student Association President · Term: 2018–2019</p>
-    <ul class="link-list">
-      <li><a href="https://www.facebook.com/share/p/1EdbCikrw5/">Candidate announcement and policy presentation</a></li>
-      <li><a href="https://www.facebook.com/share/p/1Fds5SuCCh/">Official election-results announcement</a></li>
-      <li><a href="https://www.facebook.com/share/p/1KCFtzHSUo/">Additional event organized during the term (event details pending transcription)</a></li>
-    </ul>
-    <p class="muted work-note">The role and term are confirmed by the owner; the linked election announcement explicitly declares the ticket elected. Student ID and other unnecessary personal identifiers are intentionally omitted.</p>
-  </article>
-  <article class="work-entry" id="chat-cereals">
-    <div class="work-entry-top"><p class="card-index">COMMUNITY PROGRAMME / DATE RANGE NOT ESTABLISHED</p><span class="work-status">FOUNDER &amp; ORGANIZER</span></div>
-    <h3>五股雜量（Chat Cereals）</h3>
-    <p>Founded and organized the 五股雜量 series, assembling a team for each edition and coordinating its planning and delivery. The programme archive documents activities and discussions spanning topics such as gender, public exchange, and international issues. The series included activities such as「五股雜量－番薯：虛擬聯合國講座」.</p>
-    <p class="work-meta">Role: founder · initiator · team organization · programme planning and execution</p>
-    <a class="text-link" href="https://chatcereals.wordpress.com/">Explore the Chat Cereals archive <span aria-hidden="true">↗</span></a>
-    <p class="muted work-note">Each edition was organized by the owner. The number of editions, team size, and aggregate outcomes are not stated because they have not been independently established.</p>
-  </article>
-</section>
+
 
 <section class="work-section" id="year-2017" aria-labelledby="year-2017-title">
   <div class="section-heading"><p class="eyebrow">2017</p><h2 id="year-2017-title">Music mentorship &amp; creative guidance</h2></div>
@@ -125,6 +103,35 @@ permalink: /work/
       <li><a href="https://will-news.info/2019/10/06/%E9%82%84%E6%88%91%E5%AE%89%E5%85%A8%E8%81%AF%E5%A4%A7%E8%B7%AF%EF%BC%814%E5%A4%A9%E9%80%BE%E5%8D%83%E5%B8%AB%E7%94%9F%E9%80%A3%E7%BD%B2/">Read the contemporary report with details of the petition and explainer video</a></li>
     </ul>
   </article>
+</section>
+
+<section class="work-section" id="year-2018" aria-labelledby="year-2018-title">
+  <div class="section-heading"><p class="eyebrow">2018–2019</p><h2 id="year-2018-title">Student leadership &amp; community</h2></div>
+  <article class="work-entry" id="nuu-student-association">
+    <div class="work-entry-top"><p class="card-index">2018–2019 / STUDENT GOVERNANCE</p><span class="work-status">15TH-TERM PRESIDENT</span></div>
+    <h3>國立聯合大學學生會第十五屆會長</h3>
+    <p>Served as president of the 15th-term National United University Student Association from 2018 to 2019. The election-results announcement identified the ticket of 羅生昊 (president) and 金佩臻 (vice president) as elected. The published result recorded 91 votes for the ticket, 67 votes for “以上皆不贊成,” and 158 valid ballots.</p>
+    <p class="work-meta">Role: Student Association President · Term: 2018–2019</p>
+    <ul class="link-list">
+      <li><a href="https://www.facebook.com/share/p/1EdbCikrw5/">Candidate announcement and policy presentation</a></li>
+      <li><a href="https://www.facebook.com/share/p/1Fds5SuCCh/">Official election-results announcement</a></li>
+      <li><a href="https://www.facebook.com/share/p/1KCFtzHSUo/">Additional event organized during the term (event details pending transcription)</a></li>
+    </ul>
+    <p class="muted work-note">The role and term are confirmed by the owner; the linked election announcement explicitly declares the ticket elected. Student ID and other unnecessary personal identifiers are intentionally omitted.</p>
+  </article>
+</section>
+
+<section class="work-section" id="community-programmes" aria-labelledby="community-programmes-title">
+  <div class="section-heading"><p class="eyebrow">DATE NOT ESTABLISHED</p><h2 id="community-programmes-title">Community programmes</h2></div>
+  <article class="work-entry" id="chat-cereals">
+    <div class="work-entry-top"><p class="card-index">COMMUNITY PROGRAMME / DATE RANGE NOT ESTABLISHED</p><span class="work-status">FOUNDER &amp; ORGANIZER</span></div>
+    <h3>五股雜量（Chat Cereals）</h3>
+    <p>Founded and organized the 五股雜量 series, assembling a team for each edition and coordinating its planning and delivery. The programme archive documents activities and discussions spanning topics such as gender, public exchange, and international issues. The series included activities such as「五股雜量－番薯：虛擬聯合國講座」.</p>
+    <p class="work-meta">Role: founder · initiator · team organization · programme planning and execution</p>
+    <a class="text-link" href="https://chatcereals.wordpress.com/">Explore the Chat Cereals archive <span aria-hidden="true">↗</span></a>
+    <p class="muted work-note">Each edition was organized by the owner. The number of editions, team size, and aggregate outcomes are not stated because they have not been independently established.</p>
+  </article>
+
 </section>
 
 <section class="work-section" id="ongoing" aria-labelledby="ongoing-title">
