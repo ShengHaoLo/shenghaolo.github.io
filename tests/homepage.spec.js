@@ -57,9 +57,10 @@ test('selected work page includes verified project, research and exhibition sect
   await expect(studentAssociation.getByRole('link', { name: /Additional event organized/ })).toHaveAttribute('href', 'https://www.facebook.com/share/p/1KCFtzHSUo/');
   await expect(studentAssociation).not.toContainText('U0558030');
   const community = page.locator('#community-programmes');
-  await expect(community).toContainText('DATE NOT ESTABLISHED');
+  await expect(community).toContainText('2017–2020');
   const cereals = page.locator('#chat-cereals');
   await expect(cereals).toContainText('五股雜量');
+  await expect(cereals).toContainText('2017 to 2020');
   await expect(cereals).toContainText('each edition');
   await expect(cereals.getByRole('link', { name: /Chat Cereals archive/ })).toHaveAttribute('href', 'https://chatcereals.wordpress.com/');
   const spark = page.locator('#spark-album');
