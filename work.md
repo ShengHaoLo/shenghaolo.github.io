@@ -55,12 +55,6 @@ permalink: /work/
   </div>
 </section>
 
-
-
-
-
-
-
 <section class="work-section" id="year-2019" aria-labelledby="year-2019-title">
   <div class="section-heading"><p class="eyebrow">2019</p><h2 id="year-2019-title">Civic &amp; community initiative</h2></div>
   <article class="work-entry" id="safe-nuu-road">
@@ -75,7 +69,7 @@ permalink: /work/
 </section>
 
 <section class="work-section" id="year-2018" aria-labelledby="year-2018-title">
-  <div class="section-heading"><p class="eyebrow">2018–2019</p><h2 id="year-2018-title">Student leadership &amp; community</h2></div>
+  <div class="section-heading"><p class="eyebrow">2018–2019</p><h2 id="year-2018-title">Student leadership</h2></div>
   <article class="work-entry" id="nuu-student-association">
     <div class="work-entry-top"><p class="card-index">2018–2019 / STUDENT GOVERNANCE</p><span class="work-status">15TH-TERM PRESIDENT</span></div>
     <h3>國立聯合大學學生會第十五屆會長</h3>
@@ -128,10 +122,10 @@ permalink: /work/
 <section class="work-section" id="community-programmes" aria-labelledby="community-programmes-title">
   <div class="section-heading"><p class="eyebrow">DATE NOT ESTABLISHED</p><h2 id="community-programmes-title">Community programmes</h2></div>
   <article class="work-entry" id="chat-cereals">
-    <div class="work-entry-top"><p class="card-index">COMMUNITY PROGRAMME / DATE RANGE NOT ESTABLISHED</p><span class="work-status">FOUNDER &amp; ORGANIZER</span></div>
+    <div class="work-entry-top"><p class="card-index">COMMUNITY PROGRAMME / DATE RANGE NOT ESTABLISHED</p><span class="work-status">INITIATOR &amp; ORGANIZER</span></div>
     <h3>五股雜量（Chat Cereals）</h3>
-    <p>Founded and organized the 五股雜量 series, assembling a team for each edition and coordinating its planning and delivery. The programme archive documents activities and discussions spanning topics such as gender, public exchange, and international issues. The series included activities such as「五股雜量－番薯：虛擬聯合國講座」.</p>
-    <p class="work-meta">Role: founder · initiator · team organization · programme planning and execution</p>
+    <p>Initiated and organized the 五股雜量 series, assembling a team for each edition and coordinating its planning and delivery. The programme archive documents activities and discussions spanning topics such as gender, public exchange, and international issues. The series included activities such as「五股雜量－番薯：虛擬聯合國講座」.</p>
+    <p class="work-meta">Role: initiator · team organization · programme planning and execution</p>
     <a class="text-link" href="https://chatcereals.wordpress.com/">Explore the Chat Cereals archive <span aria-hidden="true">↗</span></a>
     <p class="muted work-note">Each edition was organized by the owner. The number of editions, team size, and aggregate outcomes are not stated because they have not been independently established.</p>
   </article>
