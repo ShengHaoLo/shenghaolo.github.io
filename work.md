@@ -90,7 +90,7 @@ permalink: /work/
     <div class="work-entry-top"><p class="card-index">2017 / ALBUM PROJECT</p><span class="work-status">CO-GUIDANCE</span></div>
     <h3>《星火》— 〈星火〉</h3>
     <p>Co-guided the participating students as they developed and completed the title song〈星火〉for the 2017 album《星火》. The contribution focused on guiding the student participants through the process of completing the song.</p>
-    <p class="work-meta">Role: co-guidance · Student creative development · Song completion</p>
+    <p class="work-meta">Role: co-guidance (共同指導) · Student creative development · Song completion</p>
     <a class="text-link" href="https://www.facebook.com/share/1Bsu3Uv298/">View the original project post <span aria-hidden="true">↗</span></a>
   </article>
 </section>
@@ -109,7 +109,7 @@ permalink: /work/
       <h4>〈啟程〉</h4>
       <p class="work-meta">共同作詞 · 共同攝影</p>
     </div>
-    <p class="work-meta">Additional contribution: MV promotion · Compilation release promotion</p>
+    <p class="work-meta">Additional contribution: MV promotion (MV 宣傳) · Compilation release promotion</p>
     <p class="work-meta">Release: 19 August 2016 · Album showcase: 21 August 2016, CLAPPER STUDIO, Syntrend Creative Park, Taipei</p>
     <ul class="link-list">
       <li><a href="https://www.books.com.tw/products/0020194166">View the album listing on Books.com.tw</a></li>
