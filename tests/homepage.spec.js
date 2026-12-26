@@ -64,10 +64,12 @@ test('selected work page includes verified project, research and exhibition sect
   await expect(cereals.getByRole('link', { name: /Chat Cereals archive/ })).toHaveAttribute('href', 'https://chatcereals.wordpress.com/');
   const spark = page.locator('#spark-album');
   await expect(spark).toContainText('〈星火〉');
-  await expect(spark).toContainText('Co-guided');
+  await expect(spark).toContainText('Co-guidance');
+  await expect(spark).toContainText('共同指導');
   await expect(spark.getByRole('link', { name: /original project post/ })).toHaveAttribute('href', 'https://www.facebook.com/share/1Bsu3Uv298/');
   const qicheng = page.locator('#qicheng-album');
   await expect(qicheng).toContainText('〈想起青春的我們〉');
+  await expect(qicheng).toContainText('共同作詞');
   await expect(qicheng).toContainText('共同作曲');
   await expect(qicheng).toContainText('共同編曲');
   await expect(qicheng).toContainText('共同攝影');
