@@ -57,6 +57,39 @@ permalink: /work/
 
 
 
+
+
+
+
+<section class="work-section" id="year-2019" aria-labelledby="year-2019-title">
+  <div class="section-heading"><p class="eyebrow">2019</p><h2 id="year-2019-title">Civic &amp; community initiative</h2></div>
+  <article class="work-entry" id="safe-nuu-road">
+    <div class="work-entry-top"><p class="card-index">2019 / STUDENT-LED ADVOCACY</p><span class="work-status">MEDIA DOCUMENTED</span></div>
+    <h3>還我安全聯大路</h3>
+    <p>Convened the “還我安全聯大路” student self-organized group at National United University, drafted a petition, coordinated campus outreach, and produced a 3D-illustrated explainer video about the road-safety issues. Contemporary reporting documented more than 1,000 student, faculty, and alumni signatures within four days. The work focused on articulating student commuting needs and communicating proposals to public authorities; it does not claim responsibility for subsequent road construction.</p>
+    <ul class="link-list">
+      <li><a href="https://unews.nccu.edu.tw/unews/1708-1-2">Read the University News report</a></li>
+      <li><a href="https://will-news.info/2019/10/06/%E9%82%84%E6%88%91%E5%AE%89%E5%85%A8%E8%81%AF%E5%A4%A7%E8%B7%AF%EF%BC%814%E5%A4%A9%E9%80%BE%E5%8D%83%E5%B8%AB%E7%94%9F%E9%80%A3%E7%BD%B2/">Read the contemporary report with details of the petition and explainer video</a></li>
+    </ul>
+  </article>
+</section>
+
+<section class="work-section" id="year-2018" aria-labelledby="year-2018-title">
+  <div class="section-heading"><p class="eyebrow">2018–2019</p><h2 id="year-2018-title">Student leadership &amp; community</h2></div>
+  <article class="work-entry" id="nuu-student-association">
+    <div class="work-entry-top"><p class="card-index">2018–2019 / STUDENT GOVERNANCE</p><span class="work-status">15TH-TERM PRESIDENT</span></div>
+    <h3>國立聯合大學學生會第十五屆會長</h3>
+    <p>Served as president of the 15th-term National United University Student Association from 2018 to 2019. The election-results announcement identified the ticket of 羅生昊 (president) and 金佩臻 (vice president) as elected. The published result recorded 91 votes for the ticket, 67 votes for “以上皆不贊成,” and 158 valid ballots.</p>
+    <p class="work-meta">Role: Student Association President · Term: 2018–2019</p>
+    <ul class="link-list">
+      <li><a href="https://www.facebook.com/share/p/1EdbCikrw5/">Candidate announcement and policy presentation</a></li>
+      <li><a href="https://www.facebook.com/share/p/1Fds5SuCCh/">Official election-results announcement</a></li>
+      <li><a href="https://www.facebook.com/share/p/1KCFtzHSUo/">Additional event organized during the term (event details pending transcription)</a></li>
+    </ul>
+    <p class="muted work-note">The role and term are confirmed by the owner; the linked election announcement explicitly declares the ticket elected. Student ID and other unnecessary personal identifiers are intentionally omitted.</p>
+  </article>
+</section>
+
 <section class="work-section" id="year-2017" aria-labelledby="year-2017-title">
   <div class="section-heading"><p class="eyebrow">2017</p><h2 id="year-2017-title">Music mentorship &amp; creative guidance</h2></div>
   <article class="work-entry" id="spark-album">
@@ -89,35 +122,6 @@ permalink: /work/
       <li><a href="https://www.facebook.com/share/p/1FG8ciRPj4/">View the original album release announcement</a></li>
     </ul>
     <p class="muted work-note">All songwriting, composition, arrangement, and photography credits are identified as collaborative contributions, not sole authorship.</p>
-  </article>
-</section>
-
-<section class="work-section" id="year-2019" aria-labelledby="year-2019-title">
-  <div class="section-heading"><p class="eyebrow">2019</p><h2 id="year-2019-title">Civic &amp; community initiative</h2></div>
-  <article class="work-entry" id="safe-nuu-road">
-    <div class="work-entry-top"><p class="card-index">2019 / STUDENT-LED ADVOCACY</p><span class="work-status">MEDIA DOCUMENTED</span></div>
-    <h3>還我安全聯大路</h3>
-    <p>Convened the “還我安全聯大路” student self-organized group at National United University, drafted a petition, coordinated campus outreach, and produced a 3D-illustrated explainer video about the road-safety issues. Contemporary reporting documented more than 1,000 student, faculty, and alumni signatures within four days. The work focused on articulating student commuting needs and communicating proposals to public authorities; it does not claim responsibility for subsequent road construction.</p>
-    <ul class="link-list">
-      <li><a href="https://unews.nccu.edu.tw/unews/1708-1-2">Read the University News report</a></li>
-      <li><a href="https://will-news.info/2019/10/06/%E9%82%84%E6%88%91%E5%AE%89%E5%85%A8%E8%81%AF%E5%A4%A7%E8%B7%AF%EF%BC%814%E5%A4%A9%E9%80%BE%E5%8D%83%E5%B8%AB%E7%94%9F%E9%80%A3%E7%BD%B2/">Read the contemporary report with details of the petition and explainer video</a></li>
-    </ul>
-  </article>
-</section>
-
-<section class="work-section" id="year-2018" aria-labelledby="year-2018-title">
-  <div class="section-heading"><p class="eyebrow">2018–2019</p><h2 id="year-2018-title">Student leadership &amp; community</h2></div>
-  <article class="work-entry" id="nuu-student-association">
-    <div class="work-entry-top"><p class="card-index">2018–2019 / STUDENT GOVERNANCE</p><span class="work-status">15TH-TERM PRESIDENT</span></div>
-    <h3>國立聯合大學學生會第十五屆會長</h3>
-    <p>Served as president of the 15th-term National United University Student Association from 2018 to 2019. The election-results announcement identified the ticket of 羅生昊 (president) and 金佩臻 (vice president) as elected. The published result recorded 91 votes for the ticket, 67 votes for “以上皆不贊成,” and 158 valid ballots.</p>
-    <p class="work-meta">Role: Student Association President · Term: 2018–2019</p>
-    <ul class="link-list">
-      <li><a href="https://www.facebook.com/share/p/1EdbCikrw5/">Candidate announcement and policy presentation</a></li>
-      <li><a href="https://www.facebook.com/share/p/1Fds5SuCCh/">Official election-results announcement</a></li>
-      <li><a href="https://www.facebook.com/share/p/1KCFtzHSUo/">Additional event organized during the term (event details pending transcription)</a></li>
-    </ul>
-    <p class="muted work-note">The role and term are confirmed by the owner; the linked election announcement explicitly declares the ticket elected. Student ID and other unnecessary personal identifiers are intentionally omitted.</p>
   </article>
 </section>
 
