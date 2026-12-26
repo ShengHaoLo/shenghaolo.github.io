@@ -120,14 +120,14 @@ permalink: /work/
 </section>
 
 <section class="work-section" id="community-programmes" aria-labelledby="community-programmes-title">
-  <div class="section-heading"><p class="eyebrow">DATE NOT ESTABLISHED</p><h2 id="community-programmes-title">Community programmes</h2></div>
+  <div class="section-heading"><p class="eyebrow">2017–2020</p><h2 id="community-programmes-title">Community programmes</h2></div>
   <article class="work-entry" id="chat-cereals">
-    <div class="work-entry-top"><p class="card-index">COMMUNITY PROGRAMME / DATE RANGE NOT ESTABLISHED</p><span class="work-status">INITIATOR &amp; ORGANIZER</span></div>
+    <div class="work-entry-top"><p class="card-index">COMMUNITY PROGRAMME / 2017–2020</p><span class="work-status">INITIATOR &amp; ORGANIZER</span></div>
     <h3>五股雜量（Chat Cereals）</h3>
     <p>Initiated and organized the 五股雜量 series, assembling a team for each edition and coordinating its planning and delivery. The programme archive documents activities and discussions spanning topics such as gender, public exchange, and international issues. The series included activities such as「五股雜量－番薯：虛擬聯合國講座」.</p>
     <p class="work-meta">Role: initiator · team organization · programme planning and execution</p>
     <a class="text-link" href="https://chatcereals.wordpress.com/">Explore the Chat Cereals archive <span aria-hidden="true">↗</span></a>
-    <p class="muted work-note">Each edition was organized by the owner. The number of editions, team size, and aggregate outcomes are not stated because they have not been independently established.</p>
+    <p class="muted work-note">The programme ran from 2017 to 2020. Each edition was organized by the owner; the number of editions, team size, and aggregate outcomes are not stated because they have not been independently established.</p>
   </article>
 
 </section>
