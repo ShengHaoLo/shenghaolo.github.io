@@ -47,6 +47,35 @@ test('selected work page includes verified project, research and exhibition sect
   for (const item of ['IME-TW', 'GisneyLand', 'bPM', 'J-TOUR', '摸無路工作室', '還我安全聯大路', '版本不相容', '[DEMO] 說話']) {
     await expect(page.getByText(item, { exact: false }).first()).toBeVisible();
   }
+  for (const section of ['year-2018', 'year-2017', 'year-2016']) {
+    await expect(page.locator(`#${section}`), `expected historical section #${section}`).toHaveCount(1);
+  }
+  const studentAssociation = page.locator('#nuu-student-association');
+  await expect(studentAssociation).toContainText('15th-term');
+  await expect(studentAssociation).toContainText('91 votes');
+  await expect(studentAssociation.getByRole('link', { name: /Official election-results announcement/ })).toHaveAttribute('href', 'https://www.facebook.com/share/p/1Fds5SuCCh/');
+  await expect(studentAssociation.getByRole('link', { name: /Additional event organized/ })).toHaveAttribute('href', 'https://www.facebook.com/share/p/1KCFtzHSUo/');
+  await expect(studentAssociation).not.toContainText('U0558030');
+  const community = page.locator('#community-programmes');
+  await expect(community).toContainText('2017–2020');
+  const cereals = page.locator('#chat-cereals');
+  await expect(cereals).toContainText('五股雜量');
+  await expect(cereals).toContainText('2017 to 2020');
+  await expect(cereals).toContainText('each edition');
+  await expect(cereals.getByRole('link', { name: /Chat Cereals archive/ })).toHaveAttribute('href', 'https://chatcereals.wordpress.com/');
+  const spark = page.locator('#spark-album');
+  await expect(spark).toContainText('〈星火〉');
+  await expect(spark).toContainText('co-guidance');
+  await expect(spark).toContainText('共同指導');
+  await expect(spark.getByRole('link', { name: /original project post/ })).toHaveAttribute('href', 'https://www.facebook.com/share/1Bsu3Uv298/');
+  const qicheng = page.locator('#qicheng-album');
+  await expect(qicheng).toContainText('〈想起青春的我們〉');
+  await expect(qicheng).toContainText('共同作詞');
+  await expect(qicheng).toContainText('共同作曲');
+  await expect(qicheng).toContainText('共同編曲');
+  await expect(qicheng).toContainText('共同攝影');
+  await expect(qicheng).toContainText('MV promotion');
+  await expect(qicheng.getByRole('link', { name: /Books.com.tw/ })).toHaveAttribute('href', 'https://www.books.com.tw/products/0020194166');
   const civic = page.locator('#safe-nuu-road');
   await expect(civic).toContainText('more than 1,000');
   await expect(civic.getByRole('link', { name: /contemporary report with details/ })).toHaveAttribute('href', /will-news\.info/);

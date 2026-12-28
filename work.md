@@ -68,6 +68,70 @@ permalink: /work/
   </article>
 </section>
 
+<section class="work-section" id="year-2018" aria-labelledby="year-2018-title">
+  <div class="section-heading"><p class="eyebrow">2018–2019</p><h2 id="year-2018-title">Student leadership</h2></div>
+  <article class="work-entry" id="nuu-student-association">
+    <div class="work-entry-top"><p class="card-index">2018–2019 / STUDENT GOVERNANCE</p><span class="work-status">15TH-TERM PRESIDENT</span></div>
+    <h3>國立聯合大學學生會第十五屆會長</h3>
+    <p>Served as president of the 15th-term National United University Student Association from 2018 to 2019. The election-results announcement identified the ticket of 羅生昊 (president) and 金佩臻 (vice president) as elected. The published result recorded 91 votes for the ticket, 67 votes for “以上皆不贊成,” and 158 valid ballots.</p>
+    <p class="work-meta">Role: Student Association President · Term: 2018–2019</p>
+    <ul class="link-list">
+      <li><a href="https://www.facebook.com/share/p/1EdbCikrw5/">Candidate announcement and policy presentation</a></li>
+      <li><a href="https://www.facebook.com/share/p/1Fds5SuCCh/">Official election-results announcement</a></li>
+      <li><a href="https://www.facebook.com/share/p/1KCFtzHSUo/">Additional event organized during the term (event details pending transcription)</a></li>
+    </ul>
+    <p class="muted work-note">The role and term are confirmed by the owner; the linked election announcement explicitly declares the ticket elected. Student ID and other unnecessary personal identifiers are intentionally omitted.</p>
+  </article>
+</section>
+
+<section class="work-section" id="year-2017" aria-labelledby="year-2017-title">
+  <div class="section-heading"><p class="eyebrow">2017</p><h2 id="year-2017-title">Music mentorship &amp; creative guidance</h2></div>
+  <article class="work-entry" id="spark-album">
+    <div class="work-entry-top"><p class="card-index">2017 / ALBUM PROJECT</p><span class="work-status">CO-GUIDANCE</span></div>
+    <h3>《星火》— 〈星火〉</h3>
+    <p>Co-guided the participating students as they developed and completed the title song〈星火〉for the 2017 album《星火》. The contribution focused on guiding the student participants through the process of completing the song.</p>
+    <p class="work-meta">Role: co-guidance (共同指導) · Student creative development · Song completion</p>
+    <a class="text-link" href="https://www.facebook.com/share/1Bsu3Uv298/">View the original project post <span aria-hidden="true">↗</span></a>
+  </article>
+</section>
+
+<section class="work-section" id="year-2016" aria-labelledby="year-2016-title">
+  <div class="section-heading"><p class="eyebrow">2016</p><h2 id="year-2016-title">Music creation &amp; visual collaboration</h2></div>
+  <article class="work-entry" id="qicheng-album">
+    <div class="work-entry-top"><p class="card-index">2016 / HIGH SCHOOL ORIGINAL GRADUATION SONG COMPILATION</p><span class="work-status">CO-CREATION &amp; PROMOTION</span></div>
+    <h3>《啟程》2016 高中原創畢業歌合輯</h3>
+    <p>Contributed to the compilation through collaborative songwriting, music arrangement, photography, and music-video promotion. Credits are separated by song to reflect the actual scope of each contribution.</p>
+    <div class="work-subentry">
+      <h4>〈想起青春的我們〉</h4>
+      <p class="work-meta">共同作詞 · 共同作曲 · 共同編曲</p>
+    </div>
+    <div class="work-subentry">
+      <h4>〈啟程〉</h4>
+      <p class="work-meta">共同作詞 · 共同攝影</p>
+    </div>
+    <p class="work-meta">Additional contribution: MV promotion (MV 宣傳) · Compilation release promotion</p>
+    <p class="work-meta">Release: 19 August 2016 · Album showcase: 21 August 2016, CLAPPER STUDIO, Syntrend Creative Park, Taipei</p>
+    <ul class="link-list">
+      <li><a href="https://www.books.com.tw/products/0020194166">View the album listing on Books.com.tw</a></li>
+      <li><a href="https://www.facebook.com/share/p/1FG8ciRPj4/">View the original album release announcement</a></li>
+    </ul>
+    <p class="muted work-note">All songwriting, composition, arrangement, and photography credits are identified as collaborative contributions, not sole authorship.</p>
+  </article>
+</section>
+
+<section class="work-section" id="community-programmes" aria-labelledby="community-programmes-title">
+  <div class="section-heading"><p class="eyebrow">2017–2020</p><h2 id="community-programmes-title">Community programmes</h2></div>
+  <article class="work-entry" id="chat-cereals">
+    <div class="work-entry-top"><p class="card-index">COMMUNITY PROGRAMME / 2017–2020</p><span class="work-status">INITIATOR &amp; ORGANIZER</span></div>
+    <h3>五股雜量（Chat Cereals）</h3>
+    <p>Initiated and organized the 五股雜量 series, assembling a team for each edition and coordinating its planning and delivery. The programme archive documents activities and discussions spanning topics such as gender, public exchange, and international issues. The series included activities such as「五股雜量－番薯：虛擬聯合國講座」.</p>
+    <p class="work-meta">Role: initiator · team organization · programme planning and execution</p>
+    <a class="text-link" href="https://chatcereals.wordpress.com/">Explore the Chat Cereals archive <span aria-hidden="true">↗</span></a>
+    <p class="muted work-note">The programme ran from 2017 to 2020. Each edition was organized by the owner; the number of editions, team size, and aggregate outcomes are not stated because they have not been independently established.</p>
+  </article>
+
+</section>
+
 <section class="work-section" id="ongoing" aria-labelledby="ongoing-title">
   <div class="section-heading"><p class="eyebrow">ONGOING / DATE NOT ESTABLISHED</p><h2 id="ongoing-title">Technology &amp; creative projects</h2></div>
   <p class="section-intro">The following projects are active, collaborative, or publicly documented, but their start dates are not yet confirmed. They are kept outside the dated timeline to avoid implying an unsupported chronology.</p>
